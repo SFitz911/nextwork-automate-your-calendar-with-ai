@@ -1,0 +1,5 @@
+$ /workspace/nextwork-portfolio/.venv/bin/python -m pytest -q -p no:cacheprovider tests 2>&1 | tail -1 | grep -q '2 passed' && grep -q 'clashes with Dentist' docs/run.json && echo CAL OK
+
+CAL OK
+
+[exit code 0]

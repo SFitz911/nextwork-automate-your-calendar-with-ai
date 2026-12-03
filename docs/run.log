@@ -1,0 +1,51 @@
+[
+ {
+  "id": "m1",
+  "extracted": {
+   "date": "2026-12-08",
+   "time": "10:00",
+   "minutes": 45,
+   "topic": "review the logo drafts"
+  },
+  "action": "booked",
+  "slot": "2026-12-08 10:00-10:45",
+  "draft": "Hi Maya, booked for Tue 08 Dec at 10:00. See you then."
+ },
+ {
+  "id": "m2",
+  "extracted": {
+   "date": "2026-12-08",
+   "time": "14:30",
+   "minutes": 30,
+   "topic": "contract renewal"
+  },
+  "action": "propose",
+  "why": "clashes with Dentist",
+  "proposed": "2026-12-08 15:00",
+  "draft": "Hi Lee, that time doesn't work for me. Could we do Tue 08 Dec at 15:00 instead?"
+ },
+ {
+  "id": "m3",
+  "extracted": {
+   "date": "2026-12-09",
+   "time": "12:00",
+   "minutes": 60,
+   "topic": "Lunch"
+  },
+  "action": "booked",
+  "slot": "2026-12-09 12:00-13:00",
+  "draft": "Hi Sam, booked for Wed 09 Dec at 12:00. See you then."
+ },
+ {
+  "id": "m4",
+  "extracted": {
+   "date": null,
+   "time": null,
+   "minutes": null,
+   "topic": "outage"
+  },
+  "action": "ask",
+  "draft": "Hi Ops, happy to meet. Which day and time suit you, and for how long?",
+  "why": "missing or unclear date/time"
+ }
+]

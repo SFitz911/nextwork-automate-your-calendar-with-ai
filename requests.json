@@ -1,0 +1,6 @@
+[
+ {"id": "m1", "from": "maya@studio.example", "text": "Can we meet on 2026-12-08 at 10:00 for 45 minutes to review the logo drafts?"},
+ {"id": "m2", "from": "lee@client.example", "text": "Quick sync 2026-12-08 at 14:30, 30 min, about the contract renewal."},
+ {"id": "m3", "from": "sam@friends.example", "text": "Lunch on 2026-12-09 at 12:00? An hour should do."},
+ {"id": "m4", "from": "ops@hosting.example", "text": "We need you on a call sometime next week about the outage."}
+]
